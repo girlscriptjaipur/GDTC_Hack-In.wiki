@@ -1,1 +1,36 @@
-Welcome to the GDTC_Hack-In wiki!
+# Welcome to the GDTC_Hack-In wiki!
+
+A week-long coding challenge in which participants build a small-scale project using the latest technologies. They would be provided with all the required resources and reference materials along with the guidance of mentors. The goal of this event is to encourage community members to learn new technologies and evolve continuously in the tech industry.
+
+***
+
+## Instructions
+1. Fork the repository and clone it to your PC.
+2. Put your code inside the cloned repository in a folder name **<Project ID>:<Participant Name>** which should contain the source code and screenshots of your developed project.
+3. Please include a README.md in the project folder, and give a brief description of the project and how you created it, along with a list of dependencies(if any).
+4. Push it to your forked repository.
+5. Create Pull Request and we will take care of the rest.
+
+***
+
+## Projects
+
+| __Project ID__ | __Mentor Name__ | __Project Name__ |
+|-------------|------------|------------|
+| P01         |  Aashis Kumar   |   Build To-Do-List    |
+| P02         | Abhishek Kumar Sah |   Health Calculator   |
+| P03         | Adhikansh Mittal |   Stackoverflow's Miniature   |
+| P04         |  Akanshi Srivastava |  Scientific Calculator    |
+| P05         | Chirag Sharma |   Want to predict your result?   |
+| P06         | Hrushikesh Bodas |   Chatbot   |
+| P07         | James George |    HandCricket Game  |
+| P08         | Maitree Rawat |  Face Recognition    |
+| P09         | Naveen Kumawat |  Being Invisible    |
+| P10         | Sanket Chaudhari  |    Play with Numbers  |
+| P11         | Somya Kapoor |   Guessing Game   |
+| P12         | Sonu Sourav |   Tech Talk   |
+| P13         | Soumya Ghosh Dastidar |  Content Aggregator    |
+| P14         | Tushar Sadana |  The Blockchain    |
+| P15         | Varun krishna s |   Tic Tac Toe   |
+| P16         | Ankan |  The Face Reader    |
+| P17         | Yash Mor |   The Ice-Cream Store   |
