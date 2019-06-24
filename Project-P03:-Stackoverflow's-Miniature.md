@@ -1,4 +1,3 @@
-# Project P03: Stackoverflow's Miniature
 ## Mentor:  [Adhikansh Mittal](https://github.com/HrithikMittal)
 
 ### DETAILS OF PROJECT:
