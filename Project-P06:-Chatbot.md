@@ -1,4 +1,3 @@
-# Project P06: Chatbot
 ## Mentor:  [Hrushikesh Bodas](https://github.com/HrushikeshBodas)
 
 ### Details:
