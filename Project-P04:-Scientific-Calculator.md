@@ -1,4 +1,3 @@
-# Project P04: Scientific Calculator
 ## Mentor:  [Akanshi Srivastava](https://github.com/akanshi32)
 
 ### DETAILS OF THE PROJECT
