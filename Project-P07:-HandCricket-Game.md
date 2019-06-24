@@ -1,4 +1,3 @@
-# Project P06: HandCricket Game
 ## Mentor:  [James George](https://github.com/jamesgeorge007)
 
 ### Details
