@@ -1,4 +1,3 @@
-# Project P01: Build To-Do-List
 ## Mentor:  [Aashis Kumar](https://github.com/aesher9o1)
 
 ### DETAILS OF THE PROJECT:
