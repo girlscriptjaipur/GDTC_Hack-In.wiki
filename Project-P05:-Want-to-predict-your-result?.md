@@ -1,4 +1,3 @@
-# Project P05: Want to predict your result?
 ## Mentor:  [Chirag Sharma](https://github.com/iamchirgsharma)
 
 ### Tech Stack: Python (Data Cleaning, Analysis, and Visualization), Jupyter Notebook, Machine Learning
