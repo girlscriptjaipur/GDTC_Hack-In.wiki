@@ -1,4 +1,3 @@
-# Project P02: Health Calculator 
 ## Mentor:  [Abhishek Kumar Sah](https://github.com/theabhishekavi)
 
 ### DETAILS OF PROJECT :-
