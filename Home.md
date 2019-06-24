@@ -17,13 +17,13 @@ A week-long coding challenge in which participants build a small-scale project u
 
 | __Project ID__ | __Mentor Name__ | __Project Name__ |
 |-------------|------------|------------|
-| P01 | [Aashis Kumar](https://github.com/aesher9o1) | Build To-Do-List |
-| P02 | [Abhishek Kumar Sah](https://github.com/theabhishekavi) | Health Calculator |
-| P03 | [Adhikansh Mittal](https://github.com/HrithikMittal) | Stackoverflow's Miniature |
-| P04 | [Akanshi Srivastava](https://github.com/akanshi32) | Scientific Calculator |
-| P05 | [Chirag Sharma](https://github.com/iamchirgsharma) | Want to predict your result? |
-| P06 | [Hrushikesh Bodas](https://github.com/HrushikeshBodas) | Chatbot |
-| P07 | [James George](https://github.com/jamesgeorge007) |    HandCricket Game |
+| P01 | [Aashis Kumar](https://github.com/aesher9o1) | [Build To-Do-List](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P01:-Build-To-Do-List) |
+| P02 | [Abhishek Kumar Sah](https://github.com/theabhishekavi) | [Health Calculator](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P02:-Health-Calculator) |
+| P03 | [Adhikansh Mittal](https://github.com/HrithikMittal) | [Stackoverflow's Miniature](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P03:-Stackoverflow's-Miniature) |
+| P04 | [Akanshi Srivastava](https://github.com/akanshi32) | [Scientific Calculator](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P04:-Scientific-Calculator) |
+| P05 | [Chirag Sharma](https://github.com/iamchirgsharma) | [Want to predict your result?](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P05:-Want-to-predict-your-result%3F) |
+| P06 | [Hrushikesh Bodas](https://github.com/HrushikeshBodas) | [Chatbot](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P06:-Chatbot) |
+| P07 | [James George](https://github.com/jamesgeorge007) | [HandCricket Game](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P07:-HandCricket-Game) |
 | P08 | Maitree Rawat |  Face Recognition    |
 | P09         | Naveen Kumawat |  Being Invisible    |
 | P10         | Sanket Chaudhari  |    Play with Numbers  |
