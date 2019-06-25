@@ -33,4 +33,4 @@ A week-long coding challenge in which participants build a small-scale project u
 | P14 |  [Tushar Sadana](https://github.com/tusharsadana) | [Blockchain](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P14:-Blockchain) |
 | P15 |  [Varun Krishna S](https://github.com/vhawk19) | [Tic Tac Toe](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P15:-Tic-Tac-Toe) |
 | P16 |  [Ankan](https://github.com/ankanbal) | [Face Reader](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P16:-The-Face-Reader) |
-| P17         | Yash Mor |   The Ice-Cream Store   |
+| P17 |  [Yash Mor](https://github.com/yashmor31) | [Ice Cream Store](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P17:-Ice-Cream-Store) |
