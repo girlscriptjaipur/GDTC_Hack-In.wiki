@@ -10,6 +10,7 @@ Support.
 4. DialogFlow
 5. Kommunicate Support
 ### Resources
+* https://medium.com/@harivigneshjayapalan/android-baking-a-simple-chatbot-in-30-minutes-aiml-ff43c3269025
 * https://dzone.com/articles/build-android-chatbot-withdialogflow-apiai
 * https://android.jlelse.eu/building-chatbot-with-firebase-and-api-ai-5b787fe693a9
 * https://www.kommunicate.io/
