@@ -10,12 +10,12 @@ The prerequisites for this project is basic understanding of mathematics,basic p
 2) OpenCV
 3) IMUTILS VIDEO
 ### ROAD MAP:
-1) Introduction to basic and intermediate OpenCV
-2) Acquaintance with OpenCV trackers such as KCF, CSRT etc.
-3) Real time detection and tracking experience.
+* Introduction to basic and intermediate OpenCV
+* Acquaintance with OpenCV trackers such as KCF, CSRT etc.
+* Real time detection and tracking experience.
 ### FUTURE SCOPE:
-1) Can be used with Raspberry pi with web cam to detect robbery.
-2) Can be used with Quadrone to track real time person.
-3) Can be used to detect over speeding vehicles in smart traffic management system.
+* Can be used with Raspberry pi with web cam to detect robbery.
+* Can be used with Quadrone to track real time person.
+* Can be used to detect over speeding vehicles in smart traffic management system.
 ### REFERENCE:
 Will be provided after the beginning of the work plan.
