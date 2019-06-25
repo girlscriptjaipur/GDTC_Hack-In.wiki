@@ -31,6 +31,6 @@ A week-long coding challenge in which participants build a small-scale project u
 | P12 |  [Sonu Saurav](https://github.com/sonusourav) | [Tech Talk](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P12:-Tech-Talk) |
 | P13 |  [Soumya Ghosh Dastidar](https://github.com/gdsoumya) | [Content Aggregator](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P13:-Content-Aggregator) |
 | P14 |  [Tushar Sadana](https://github.com/tusharsadana) | [Blockchain](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P14:-Blockchain) |
-| P15         | Varun krishna s |   Tic Tac Toe   |
+| P14 |  [Varun Krishna S](https://github.com/vhawk19) | [Tic Tac Toe](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P15:-Tic-Tac-Toe) |
 | P16         | Ankan |  The Face Reader    |
 | P17         | Yash Mor |   The Ice-Cream Store   |
