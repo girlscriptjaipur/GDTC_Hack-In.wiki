@@ -8,9 +8,9 @@ A simple app to save user’s To-Do list on the server (MongoDB) and fetch it (A
 3) MongoDB 
 4) Firebase CLI
 ### ROAD MAP:
-Angular app setup and templating 2 days
-Node.js and express setup 1 day 
-MongoDB setup and API testing 2 days
+* Angular app setup and templating 2 days
+* Node.js and express setup 1 day 
+* MongoDB setup and API testing 2 days
 ### CONCLUSION:
 This will complete the participant’s introduction to mean stack
 ### REFERENCE:
