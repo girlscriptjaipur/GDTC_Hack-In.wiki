@@ -8,6 +8,6 @@ Wait wait wait!! That’s not the only thing you are going to learn because we g
 2) Programming Language and Libraries - Python :Numpy, OpenCV Module
 3) Tools Required - Linux OS, Jupyter Notebook Python interpreter (version 3)
 ### REFERENCE:
-https://access.redhat.com/articles/1189123
-https://www.w3schools.com/python/
-https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html
+* https://access.redhat.com/articles/1189123
+* https://www.w3schools.com/python/
+* https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html
