@@ -15,4 +15,6 @@ Much more to be planned out. Technology stack
 1. Node.js
 2. Ink (React for the Terminal)
 ### Resources
-https://opensource.com/article/18/7/node-js-interactive-cli https://scotch.io/tutorials/build-an-interactive-command-line-application-with-nodejs https://codeburst.io/building-a-node-js-interactive-cli-3cb80ed76c86 https://github.com/vadimdemedes/ink
+* https://opensource.com/article/18/7/node-js-interactive-cli 
+* https://scotch.io/tutorials/build-an-interactive-command-line-application-with-nodejs https://codeburst.io/building-a-node-js-interactive-cli-3cb80ed76c86 
+* https://github.com/vadimdemedes/ink
