@@ -11,7 +11,8 @@ serve any purpose, still it offers much learning experience. These are the featu
 ● Validate user input (acceptable input is between 0-6).
 
 Choosing the winner. Display stats.
-Much more to be planned out. Technology stack
+Much more to be planned out. 
+### Technology stack
 1. Node.js
 2. Ink (React for the Terminal)
 ### Resources
