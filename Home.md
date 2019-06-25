@@ -27,7 +27,7 @@ A week-long coding challenge in which participants build a small-scale project u
 | P08 |  [Maitree Rawat](https://github.com/maitreerawat) | [Face Recognition](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P08:-Face-Recognition) |
 | P09 |  [Naveen Kumawat](https://github.com/navnnkk) | [Being Invisible!](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P09:-Being-Invisible!) |
 | P10 |  [Sanket Chaudhari](https://github.com/sanket143) | [Play with Numbers](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P10:-Play-with-Numbers) |
-| P11         | Somya Kapoor |   Guessing Game   |
+| P11 |  [Somya Kapoor](https://github.com/somya-kapoor) | [Guessing Game](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P11:-Guessing-Game) |
 | P12         | Sonu Sourav |   Tech Talk   |
 | P13         | Soumya Ghosh Dastidar |  Content Aggregator    |
 | P14         | Tushar Sadana |  The Blockchain    |
