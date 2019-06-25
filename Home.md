@@ -29,7 +29,7 @@ A week-long coding challenge in which participants build a small-scale project u
 | P10 |  [Sanket Chaudhari](https://github.com/sanket143) | [Play with Numbers](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P10:-Play-with-Numbers) |
 | P11 |  [Somya Kapoor](https://github.com/somya-kapoor) | [Guessing Game](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P11:-Guessing-Game) |
 | P12 |  [Sonu Saurav](https://github.com/sonusourav) | [Tech Talk](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P12:-Tech-Talk) |
-| P13         | Soumya Ghosh Dastidar |  Content Aggregator    |
+| P12 |  [Soumya Ghosh Dastidar](https://github.com/gdsoumya) | [Content Aggregator](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P13:-Content-Aggregator) |
 | P14         | Tushar Sadana |  The Blockchain    |
 | P15         | Varun krishna s |   Tic Tac Toe   |
 | P16         | Ankan |  The Face Reader    |
