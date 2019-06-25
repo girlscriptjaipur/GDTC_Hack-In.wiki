@@ -10,5 +10,6 @@ Here student also learn how to host API on heroku and how to use the online data
 3. MongoDB
 4. EJS/scripting language(optional for UI) 5.Heroku
 ### Resources to refer:
-https://github.com/HrithikMittal/Minature-Stackoverflow-APIs https://nodejs.org/api/http.html
-https://www.mongodb.com/
+* https://github.com/HrithikMittal/Minature-Stackoverflow-APIs 
+* https://nodejs.org/api/http.html
+* https://www.mongodb.com/
