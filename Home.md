@@ -28,7 +28,7 @@ A week-long coding challenge in which participants build a small-scale project u
 | P09 |  [Naveen Kumawat](https://github.com/navnnkk) | [Being Invisible!](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P09:-Being-Invisible!) |
 | P10 |  [Sanket Chaudhari](https://github.com/sanket143) | [Play with Numbers](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P10:-Play-with-Numbers) |
 | P11 |  [Somya Kapoor](https://github.com/somya-kapoor) | [Guessing Game](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P11:-Guessing-Game) |
-| P12 |  [Sonu Saurav](https://github.com/sonusourav) | [Tech Talk](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P12:-Tech-Talk) |
+| P12 |  [Sonu Sourav](https://github.com/sonusourav) | [Tech Talk](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P12:-Tech-Talk) |
 | P13 |  [Soumya Ghosh Dastidar](https://github.com/gdsoumya) | [Content Aggregator](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P13:-Content-Aggregator) |
 | P14 |  [Tushar Sadana](https://github.com/tusharsadana) | [Blockchain](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P14:-Blockchain) |
 | P15 |  [Varun Krishna S](https://github.com/vhawk19) | [Tic Tac Toe](https://github.com/girlscriptjaipur/GDTC_Hack-In/wiki/Project-P15:-Tic-Tac-Toe) |
