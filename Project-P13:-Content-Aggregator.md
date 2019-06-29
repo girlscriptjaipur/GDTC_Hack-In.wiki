@@ -1,6 +1,6 @@
 ## Mentor:  [Soumya Ghosh Dastidar](https://github.com/gdsoumya)
 
-### Details
+### Goal
 To create a content aggregator using python that can collect article
 headlines and summary from source websites and present them in visually
 appealing manner through a front end client web app.
