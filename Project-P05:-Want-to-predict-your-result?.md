@@ -1,4 +1,4 @@
-## Mentor:  [Chirag Sharma](https://github.com/iamchirgsharma)
+## Mentor:  [Chirag Sharma](https://github.com/iamchiragsharma)
 
 ### Details
 This is a project from scratch to intermediate level for prediction of marks. Working through data
